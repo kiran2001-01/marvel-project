@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Thor — Profile</title>
+  <link rel="stylesheet" href="../Css/style.css">
+  <style>
+    .details { width: min(980px,92%); margin:48px auto; background:rgba(255,255,255,0.96); border-radius:14px; padding:26px; box-shadow:0 18px 60px rgba(2,6,23,0.6); }
+    .details img {
+    width: 40%;          /* nice smaller size */
+    max-width: 320px;    /* prevents it from getting too big */
+    height: auto;        /* keeps natural aspect ratio */
+    object-fit: contain; /* NO cropping */
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto 18px auto; /* centers the image */
+}
+
+    h1{ text-align:center; margin:6px 0 4px; font-size:34px;}
+    .meta{font-size:15px; color:#333; line-height:1.6;}
+    .grid{display:grid; grid-template-columns:1fr 320px; gap:18px; margin-top:18px;}
+    .card-side{background:linear-gradient(180deg,#fff,#fafafa); padding:14px; border-radius:10px;}
+    .back{display:inline-block;margin-top:16px;padding:10px 16px;background:#b88400;color:white;border-radius:8px;text-decoration:none;font-weight:700;}
+    @media (max-width:820px){ .grid{grid-template-columns:1fr;} }
+  </style>
+</head>
+<body>
+  <main class="details">
+    <img src="../Images/thor.png" alt="Thor">
+    <h1>Thor Odinson</h1>
+
+    <p class="meta">
+      Thor is the Asgardian God of Thunder. Brave, proud and powerful, he protects the realms with lightning and magic. He learns humility and leadership across his journeys.
+    </p>
+
+    <div class="grid">
+      <div>
+        <h3>Biography</h3>
+        <p class="meta">
+          Son of Odin and heir to Asgard, Thor wields mystical weapons (Mjolnir and later Stormbreaker) and commands storms. He has defended Earth from cosmic threats and matured into a wise but fierce leader.
+        </p>
+
+        <h3 style="margin-top:12px">Notable Moments</h3>
+        <ul class="meta">
+          <li>Banished and later proved worthy to wield Mjolnir.</li>
+          <li>Led battles against Thanos and other cosmic foes.</li>
+          <li>Forged Stormbreaker for cosmic-level defense.</li>
+        </ul>
+      </div>
+
+      <aside class="card-side">
+        <div><strong>Powers & Gear</strong></div>
+        <p class="meta">Superhuman strength, longevity, weather control, enchanted hammer/axe, flight, and godly resilience.</p>
+        <div class="stat" style="margin-top:10px">Power Level</div>
+        <div class="power"><span style="width:98%"></span></div>
+        <div style="margin-top:10px"><strong>Universe:</strong> MCU / Norse Myth Inspiration</div>
+      </aside>
+    </div>
+
+    <a class="back" href="index.html">⬅ Back to profiles</a>
+  </main>
+</body>
+</html>

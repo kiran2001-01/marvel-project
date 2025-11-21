@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Movie Character Profiles</title>
+  <!-- NOTE: path goes up one level to the Css folder -->
+  <link rel="stylesheet" href="../Css/style.css">
+</head>
+<body>
+
+  <header style="padding-top: 18px;">
+    <h1 class="title">Marvel Universe</h1>
+    <p style="text-align:center;color:rgba(255,255,255,0.75);margin-top:6px;margin-bottom:0;font-size:13px;">
+      Click a card for full profile — Cinematic theme & animations
+    </p>
+  </header>
+
+  <main class="container" role="main" aria-label="character grid">
+
+    <!-- Iron Man -->
+    <a class="card fade-in" href="ironman.html" aria-label="Iron Man profile">
+      <!-- optional arc/reactor accent: add <div class="arc"></div> inside the card if you want the pulsing dot -->
+      <div class="arc" aria-hidden="true"></div>
+
+      <img src="../Images/ironman.png" alt="Iron Man">
+      <h2>Iron Man</h2>
+      <p>Genius, billionaire, tech mastermind of the Avengers.</p>
+      <div class="power"><span style="width:95%;"></span></div>
+      <p class="label">Power Level: 95%</p>
+    </a>
+
+    <!-- Captain America -->
+    <a class="card fade-in" href="captain.html" aria-label="Captain America profile" style="animation-delay:80ms;">
+      <img src="../Images/captain.png" alt="Captain America">
+      <h2>Captain America</h2>
+      <p>Super soldier with unmatched leadership.</p>
+      <div class="power"><span style="width:90%;"></span></div>
+      <p class="label">Power Level: 90%</p>
+    </a>
+
+    <!-- Thor -->
+    <a class="card fade-in" href="thor.html" aria-label="Thor profile" style="animation-delay:160ms;">
+      <img src="../Images/thor.png" alt="Thor">
+      <h2>Thor</h2>
+      <p>The mighty God of Thunder.</p>
+      <div class="power"><span style="width:98%;"></span></div>
+      <p class="label">Power Level: 98%</p>
+    </a>
+
+    <!-- Black Widow -->
+    <a class="card fade-in" href="widow.html" aria-label="Black Widow profile" style="animation-delay:240ms;">
+      <img src="../Images/widow.png" alt="Black Widow">
+      <h2>Black Widow</h2>
+      <p>Elite spy, martial artist and tactician.</p>
+      <div class="power"><span style="width:80%;"></span></div>
+      <p class="label">Power Level: 80%</p>
+    </a>
+
+  </main>
+
+  <!-- small footer spacing -->
+  <footer style="height:60px"></footer>
+
+</body>
+</html>

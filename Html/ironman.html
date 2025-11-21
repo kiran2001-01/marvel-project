@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Iron Man — Profile</title>
+  <link rel="stylesheet" href="../Css/style.css">
+  <style>
+    /* small page-level tweaks so detail container looks cinematic */
+    .details {
+      width: min(980px, 92%);
+      margin: 48px auto;
+      background: rgba(255,255,255,0.96);
+      border-radius: 14px;
+      padding: 26px;
+      box-shadow: 0 18px 60px rgba(2,6,23,0.6);
+      text-align: left;
+      color: #111;
+    }
+.details img {
+    width: 40%;          /* reduced from 60% → now smaller */
+    max-width: 320px;    /* prevents large screens from making it huge */
+    height: auto;
+    object-fit: contain;
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto 18px auto;
+}
+
+
+
+
+
+    .details h1 { text-align:center; margin:6px 0 4px; font-size:34px; }
+    .meta { font-size:15px; color:#333; line-height:1.6; }
+    .grid {
+      display:grid;
+      grid-template-columns: 1fr 320px;
+      gap:18px;
+      margin-top:18px;
+    }
+    .card-side {
+      background: linear-gradient(180deg,#fff,#fafafa);
+      padding:14px;
+      border-radius:10px;
+      box-shadow: 0 10px 26px rgba(2,6,23,0.08);
+    }
+    .stat { font-weight:700; margin:10px 0; }
+    .back { display:inline-block; margin-top:16px; padding:10px 16px; background:#ff5b3a; color:white; border-radius:8px; text-decoration:none; font-weight:700;}
+    @media (max-width:820px){ .grid{grid-template-columns:1fr; } .card-side{order:2} }
+  </style>
+</head>
+<body>
+
+  <main class="details" role="main">
+    <img src="../Images/ironman.png" alt="Iron Man">
+    <h1>Iron Man (Tony Stark)</h1>
+
+    <p class="meta">
+      Tony Stark — billionaire industrialist, genius engineer and inventor — built the Iron Man armor to survive and later to defend the world.
+      Starting as a weapon-maker who learned responsibility the hard way, Tony evolved into a leader and a human who used technology to protect millions.
+    </p>
+
+    <div class="grid">
+      <div>
+        <h3>Biography</h3>
+        <p class="meta">
+          Tony Edward Stark was the CEO of Stark Industries and a prodigy in engineering. After being captured and critically wounded,
+          Tony designed an armored suit to escape and later refined the suit into the Iron Man system. Through intelligence, determination,
+          and sacrifice, Tony played a leading role in global events and ultimately made the ultimate sacrifice to save the universe.
+        </p>
+
+        <h3 style="margin-top:12px">Notable Moments</h3>
+        <ul class="meta">
+          <li>Built the Mark suit series and created the Iron Legion.</li>
+          <li>Founding Avenger and architect of advanced tech like JARVIS/FRIDAY.</li>
+          <li>Sacrificed himself in the final battle to defeat Thanos.</li>
+        </ul>
+
+        <h3 style="margin-top:12px">Quotes</h3>
+        <p class="meta"><em>"I am Iron Man."</em> — Tony Stark</p>
+      </div>
+
+      <aside class="card-side" aria-label="stats and powers">
+        <div class="stat">Powers & Gear</div>
+        <p class="meta">Powered armored suit with flight, repulsors, missiles, energy shields, and advanced AI assistance. Multiple suits for specialized missions.</p>
+
+        <div style="margin-top:12px">
+          <div style="margin-bottom:6px">Power Level</div>
+          <div class="power"><span style="width:95%"></span></div>
+          <div style="margin-top:10px"><strong>Universe:</strong> MCU</div>
+          <div style="margin-top:6px"><strong>First appearance:</strong> Iron Man (2008 film)</div>
+        </div>
+
+      </aside>
+    </div>
+
+    <a class="back" href="index.html">⬅ Back to profiles</a>
+  </main>
+
+</body>
+</html>

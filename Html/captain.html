@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Captain America — Profile</title>
+  <link rel="stylesheet" href="../Css/style.css">
+  <style>
+  .details { width: min(980px,92%); margin:48px auto; background:rgba(255,255,255,0.96); border-radius:14px; padding:26px; box-shadow:0 18px 60px rgba(2,6,23,0.6); }
+  /* remove the old global rule that stretched every image */
+  /* .details img { ... } --> replaced with specific classes below */
+
+  /* small centered poster (use class="profile-img") */
+  .profile-img {
+    width: 280px;
+    max-width: 40%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto 18px;
+    filter: brightness(1.03) contrast(1.02);
+  }
+
+  /* cinematic banner for the top (use class="details-banner") */
+  .details-banner {
+    width: 100%;
+    max-width: 900px;
+    height: 300px;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 12px;
+    display: block;
+    margin: 0 auto 18px;
+    border: 6px solid rgba(255,255,255,0.9);
+  }
+
+  h1{ text-align:center; margin:6px 0 4px; font-size:34px;}
+  .meta{font-size:15px; color:#333; line-height:1.6;}
+  .grid{display:grid; grid-template-columns:1fr 320px; gap:18px; margin-top:18px;}
+  .card-side{background:linear-gradient(180deg,#fff,#fafafa); padding:14px; border-radius:10px;}
+  .back{display:inline-block;margin-top:16px;padding:10px 16px;background:#2654c4;color:white;border-radius:8px;text-decoration:none;font-weight:700;}
+  @media (max-width:820px){ .grid{grid-template-columns:1fr;} }
+</style>
+
+</head>
+<body>
+  <main class="details">
+    <img src="../Images/captain.png" alt="Captain America" class="profile-img">
+
+    <h1>Captain America (Steve Rogers)</h1>
+
+    <p class="meta">
+      Steve Rogers was transformed from a frail young man into the super-soldier Captain America. He is a tactical leader known for courage, honor and an unshakable moral compass.
+    </p>
+
+    <div class="grid">
+      <div>
+        <h3>Biography</h3>
+        <p class="meta">
+          Recruited during World War II and enhanced by the super-soldier serum, Steve Rogers became Captain America—fighting tyranny and inspiring hope.
+          He later led the Avengers and stood as a symbol of freedom in modern times.
+        </p>
+
+        <h3 style="margin-top:12px">Notable Moments</h3>
+        <ul class="meta">
+          <li>Led the Avengers through multiple conflicts.</li>
+          <li>Wielded Mjolnir in Endgame (a pivotal moment).</li>
+          <li>Returned the shield to the past and chose a life of peace.</li>
+        </ul>
+      </div>
+
+      <aside class="card-side">
+        <div><strong>Powers & Gear</strong></div>
+        <p class="meta">Peak human strength, agility, tactical genius; uses an indestructible vibranium shield for offense and defense.</p>
+        <div class="stat" style="margin-top:10px">Power Level</div>
+        <div class="power"><span style="width:90%"></span></div>
+        <div style="margin-top:10px"><strong>Universe:</strong> MCU</div>
+      </aside>
+    </div>
+
+    <a class="back" href="index.html">⬅ Back to profiles</a>
+  </main>
+</body>
+</html>

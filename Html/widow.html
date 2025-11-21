@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Black Widow — Profile</title>
+  <link rel="stylesheet" href="../Css/style.css">
+  <style>
+    .details { width: min(980px,92%); margin:48px auto; background:rgba(255,255,255,0.96); border-radius:14px; padding:26px; box-shadow:0 18px 60px rgba(2,6,23,0.6); }
+    .details img {
+    width: 40%;          /* balanced size */
+    max-width: 320px;    /* limit size on big screens */
+    height: auto;        /* keeps natural shape */
+    object-fit: contain; /* no zoom, no crop */
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto 18px auto; /* center the image */
+}
+
+    h1{ text-align:center; margin:6px 0 4px; font-size:34px;}
+    .meta{font-size:15px; color:#333; line-height:1.6;}
+    .grid{display:grid; grid-template-columns:1fr 320px; gap:18px; margin-top:18px;}
+    .card-side{background:linear-gradient(180deg,#fff,#fafafa); padding:14px; border-radius:10px;}
+    .back{display:inline-block;margin-top:16px;padding:10px 16px;background:#111;color:white;border-radius:8px;text-decoration:none;font-weight:700;}
+    @media (max-width:820px){ .grid{grid-template-columns:1fr;} }
+  </style>
+</head>
+<body>
+  <main class="details">
+    <img src="../Images/widow.png" alt="Black Widow">
+    <h1>Natasha Romanoff (Black Widow)</h1>
+
+    <p class="meta">
+      Natasha Romanoff is a master spy, hand-to-hand combatant, and skilled tactician trained in the Red Room. She has been a vital member of the Avengers and a protector of global security.
+    </p>
+
+    <div class="grid">
+      <div>
+        <h3>Biography</h3>
+        <p class="meta">
+          Trained and conditioned in covert operations, Natasha used her espionage skills and tactical intelligence to defect and join the Avengers. She balances empathy with ruthless efficiency and has sacrificed much for her team.
+        </p>
+
+        <h3 style="margin-top:12px">Notable Moments</h3>
+        <ul class="meta">
+          <li>Defected from her handlers to join S.H.I.E.L.D. and the Avengers.</li>
+          <li>Key strategist and infiltrator in many high-stakes operations.</li>
+          <li>Made a selfless sacrifice to retrieve the Soul Stone in Endgame.</li>
+        </ul>
+      </div>
+
+      <aside class="card-side">
+        <div><strong>Powers & Skills</strong></div>
+        <p class="meta">Elite martial artist, espionage, acrobatics, tactical infiltration, and expert use of small weapons and gadgets.</p>
+        <div class="stat" style="margin-top:10px">Power Level</div>
+        <div class="power"><span style="width:80%"></span></div>
+        <div style="margin-top:10px"><strong>Universe:</strong> MCU</div>
+      </aside>
+    </div>
+
+    <a class="back" href="index.html">⬅ Back to profiles</a>
+  </main>
+</body>
+</html>
